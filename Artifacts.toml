@@ -1,7 +1,7 @@
 [[MPICH_CUDA]]
 arch = "x86_64"
 cuda = "11.8"
-git-tree-sha1 = "4948b7b328908ac8605b3fae44e8044ccf66a09b"
+git-tree-sha1 = "1cdb9c71b424ec470082ba17a6fe00ad3be82c9e"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -9,13 +9,13 @@ mpi = "mpich"
 os = "linux"
 
     [[MPICH_CUDA.download]]
-    sha256 = "19d7960b915e1de54ec7e2d730d51ff0b38b2cb4b466f89c5f9d9658a7b15b44"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.4+0/MPICH_CUDA.v5.0.4.x86_64-linux-gnu-libgfortran5-cuda+11.8-mpi+mpich.tar.gz"
+    sha256 = "88ac6aa0113c3233ddddd568db1c44036cbe4e58ed927cb19246197243dd2a04"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.5+0/MPICH_CUDA.v5.0.5.x86_64-linux-gnu-libgfortran5-cuda+11.8-mpi+mpich.tar.gz"
 [[MPICH_CUDA]]
 arch = "aarch64"
 cuda = "11.8"
 cuda_platform = "jetson"
-git-tree-sha1 = "fa0f7761095b96c1be8313beb6ce4937bc16c5f6"
+git-tree-sha1 = "cf53f02d9a11db347160958cf26f173313d13b4f"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -23,13 +23,13 @@ mpi = "mpich"
 os = "linux"
 
     [[MPICH_CUDA.download]]
-    sha256 = "f6db8895af90d77927ad1ec1b4fda699daa72ba776586645068beea6ed678dd7"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.4+0/MPICH_CUDA.v5.0.4.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+11.8-mpi+mpich.tar.gz"
+    sha256 = "282b3b146fb62e6577ecfa857ab256490cc1bc77d266b7a8dc7fad86393dcf69"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.5+0/MPICH_CUDA.v5.0.5.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+11.8-mpi+mpich.tar.gz"
 [[MPICH_CUDA]]
 arch = "aarch64"
 cuda = "11.8"
 cuda_platform = "sbsa"
-git-tree-sha1 = "a8b6630c415b842a1163260857b0c745d9f2fc1f"
+git-tree-sha1 = "5e51bd13f5d67456f9240616d210c051bc9c0fed"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -37,12 +37,12 @@ mpi = "mpich"
 os = "linux"
 
     [[MPICH_CUDA.download]]
-    sha256 = "23ac3cce9132e3d387182e4b73b1e389e7a81b3e00d75cf09f653ccab78b3974"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.4+0/MPICH_CUDA.v5.0.4.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+11.8-mpi+mpich.tar.gz"
+    sha256 = "f48fb50069a2db541aaeb8bcccf5575331a1a6b8f18ed9f4cfad1c90a964d18e"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.5+0/MPICH_CUDA.v5.0.5.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+11.8-mpi+mpich.tar.gz"
 [[MPICH_CUDA]]
 arch = "x86_64"
 cuda = "12.0"
-git-tree-sha1 = "279dc95715483586854499b1e3dad847644b4bfe"
+git-tree-sha1 = "e4cc74d4d7f3ddba99d22fe1e63c8b3d83ea1db2"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -50,13 +50,13 @@ mpi = "mpich"
 os = "linux"
 
     [[MPICH_CUDA.download]]
-    sha256 = "89bd2dc2ba94003ae70bde74aa2f9254c442e1cfc2a37009feffba212c50a69d"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.4+0/MPICH_CUDA.v5.0.4.x86_64-linux-gnu-libgfortran5-cuda+12.0-mpi+mpich.tar.gz"
+    sha256 = "300c9384bdb3d4d1cf70e12fcc82d10d542d017a75516196a00064d3565960ad"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.5+0/MPICH_CUDA.v5.0.5.x86_64-linux-gnu-libgfortran5-cuda+12.0-mpi+mpich.tar.gz"
 [[MPICH_CUDA]]
 arch = "aarch64"
 cuda = "12.0"
 cuda_platform = "jetson"
-git-tree-sha1 = "f70d82f5bc4562c70d57f3ea035a505020f077ff"
+git-tree-sha1 = "c2e214f61f23a94fce12aae3dd8e2aefaeffbb10"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -64,13 +64,13 @@ mpi = "mpich"
 os = "linux"
 
     [[MPICH_CUDA.download]]
-    sha256 = "0478c0acb11f001e7ebfc534ae998cbdec78ce79c3ed8f88e27caffbfc4d1746"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.4+0/MPICH_CUDA.v5.0.4.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.0-mpi+mpich.tar.gz"
+    sha256 = "46e78d1c31bef2d912f632d1f2078a8937693647818cf41a14accb91625287a1"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.5+0/MPICH_CUDA.v5.0.5.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.0-mpi+mpich.tar.gz"
 [[MPICH_CUDA]]
 arch = "aarch64"
 cuda = "12.0"
 cuda_platform = "sbsa"
-git-tree-sha1 = "279f1cdf42a210d7229d0fdd4c56dabcc536b37e"
+git-tree-sha1 = "5869ed91acc7ae3afdafdbdc375921627b954bcd"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -78,12 +78,12 @@ mpi = "mpich"
 os = "linux"
 
     [[MPICH_CUDA.download]]
-    sha256 = "f20364861801ad37cdd7a8b24dd2e4704b3b50070168158f2fd45b83e9eb66cc"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.4+0/MPICH_CUDA.v5.0.4.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.0-mpi+mpich.tar.gz"
+    sha256 = "c34d52f51519e8e5bb17b3d751e13ba87b19cddb1cee85beb5412ffeea326a71"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.5+0/MPICH_CUDA.v5.0.5.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.0-mpi+mpich.tar.gz"
 [[MPICH_CUDA]]
 arch = "x86_64"
 cuda = "13.0"
-git-tree-sha1 = "f08c35f970960bd53727d010f06cb0b84d1af97d"
+git-tree-sha1 = "ba693ee9d58ad8b7f10a8ca0398f6e24d4976c87"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -91,12 +91,12 @@ mpi = "mpich"
 os = "linux"
 
     [[MPICH_CUDA.download]]
-    sha256 = "b19538bd137c45df71eb77d7a32ae7d6dd49a14f968913526e330feec44ce8e7"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.4+0/MPICH_CUDA.v5.0.4.x86_64-linux-gnu-libgfortran5-cuda+13.0-mpi+mpich.tar.gz"
+    sha256 = "ae5ce52f814c64b911f53afedb9c32564c1698f16c2076a492356689cb36456f"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.5+0/MPICH_CUDA.v5.0.5.x86_64-linux-gnu-libgfortran5-cuda+13.0-mpi+mpich.tar.gz"
 [[MPICH_CUDA]]
 arch = "aarch64"
 cuda = "13.0"
-git-tree-sha1 = "a84e847fd953b47f1ab38c263e0838275fc99967"
+git-tree-sha1 = "4036e03ce5d95d49e8e5b3714482700078a55014"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
@@ -104,5 +104,5 @@ mpi = "mpich"
 os = "linux"
 
     [[MPICH_CUDA.download]]
-    sha256 = "67e470f772bfc7e9036834b05ce10eba01764ad16f510cddaeac4d54f56fee95"
-    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.4+0/MPICH_CUDA.v5.0.4.aarch64-linux-gnu-libgfortran5-cuda+13.0-mpi+mpich.tar.gz"
+    sha256 = "baeeee57bba80df512b75c53d99943ec198604f5455e7d1d9e660114cf94b05a"
+    url = "https://github.com/JuliaBinaryWrappers/MPICH_CUDA_jll.jl/releases/download/MPICH_CUDA-v5.0.5+0/MPICH_CUDA.v5.0.5.aarch64-linux-gnu-libgfortran5-cuda+13.0-mpi+mpich.tar.gz"
